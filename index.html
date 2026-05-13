@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Royal Events | Catering & Decor Services</title>
+  <meta name="description" content="Premium wedding catering and decor services for beautiful Pakistani events." />
+
+  <!-- Separate CSS file -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="#home" class="logo">
+        <span class="logo-mark">R</span>
+        Royal Events
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#catering">Catering</a>
+        <a href="#decor">Decor</a>
+        <a href="#packages">Packages</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#booking">Booking</a>
+      </nav>
+
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-content">
+        <p class="eyebrow">Premium Catering & Decor</p>
+        <h1>Elegant weddings start with unforgettable food and beautiful decor.</h1>
+        <p>From luxurious stage designs to rich Pakistani menus, we create complete event experiences for mehndi, baraat, walima, birthdays, corporate dinners, and private gatherings.</p>
+
+        <div class="hero-actions">
+          <a href="#booking" class="btn btn-primary">Get Free Quote</a>
+          <a href="#packages" class="btn btn-outline">Build Your Package</a>
+        </div>
+
+        <div class="search-panel">
+          <div class="field">
+            <label>Service</label>
+            <select id="serviceSelect">
+              <option>Catering</option>
+              <option>Decor</option>
+              <option>Catering + Decor</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label>Event Type</label>
+            <select id="eventSelect">
+              <option>Wedding</option>
+              <option>Mehndi</option>
+              <option>Baraat</option>
+              <option>Walima</option>
+              <option>Corporate Event</option>
+              <option>Private Party</option>
+            </select>
+          </div>
+
+          <button class="btn btn-primary" onclick="quickSearch()">Search</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat"><h3>500+</h3><p>Events Served</p></div>
+          <div class="stat"><h3>40+</h3><p>Menu Options</p></div>
+          <div class="stat"><h3>25+</h3><p>Decor Themes</p></div>
+          <div class="stat"><h3>4.9</h3><p>Client Rating</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="catering">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Catering Services</p>
+          <h2>Food that your guests will remember</h2>
+          <p>Choose from traditional Pakistani wedding menus, live stations, hi-tea, buffet setups, and premium dinner arrangements.</p>
+        </div>
+
+        <div class="grid grid-3">
+          <div class="card">
+            <div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1555244162-803834f70033?auto=format&fit=crop&w=900&q=80')"><span class="badge">Popular</span></div>
+            <div class="card-body">
+              <h3>Classic Wedding Buffet</h3>
+              <p>Perfect for baraat and walima events with rice, karahi, BBQ, naan, salad, desserts, and drinks.</p>
+              <div class="features"><span class="pill">100-1000 Guests</span><span class="pill">Buffet</span><span class="pill">Waiter Service</span></div>
+              <div class="price">From Rs. 1,850 / head</div>
+              <a href="#booking" class="btn btn-primary">Book Catering</a>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=900&q=80')"><span class="badge">Premium</span></div>
+            <div class="card-body">
+              <h3>Live Food Stations</h3>
+              <p>Fresh BBQ, pasta, chaat, gol gappay, dessert counters, and tea stations for high-energy events.</p>
+              <div class="features"><span class="pill">Live Cooking</span><span class="pill">Custom Counters</span><span class="pill">Premium Setup</span></div>
+              <div class="price">From Rs. 95,000</div>
+              <a href="#booking" class="btn btn-primary">Get Quote</a>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1551218808-94e220e084d2?auto=format&fit=crop&w=900&q=80')"><span class="badge">Elegant</span></div>
+            <div class="card-body">
+              <h3>Corporate & Hi-Tea</h3>
+              <p>Professional catering for office lunches, seminars, launches, birthdays, and private dinners.</p>
+              <div class="features"><span class="pill">Hi-Tea</span><span class="pill">Lunch Boxes</span><span class="pill">Corporate</span></div>
+              <div class="price">From Rs. 1,250 / head</div>
+              <a href="#booking" class="btn btn-primary">Plan Event</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="decor">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Decor Services</p>
+          <h2>Decor that turns your venue into a dream</h2>
+          <p>Stage decor, floral entrances, table styling, mehndi colors, walima elegance, lighting, walkways, and full event styling.</p>
+        </div>
+
+        <div class="grid grid-3">
+          <div class="card">
+            <div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1529634806980-85c3dd6d34ac?auto=format&fit=crop&w=900&q=80')"><span class="badge">Luxury</span></div>
+            <div class="card-body">
+              <h3>Wedding Stage Decor</h3>
+              <p>Royal stage setups with sofas, floral frames, chandeliers, backdrop panels, and premium lighting.</p>
+              <div class="features"><span class="pill">Stage</span><span class="pill">Flowers</span><span class="pill">Lighting</span></div>
+              <div class="price">From Rs. 180,000</div>
+              <a href="#booking" class="btn btn-primary">Book Decor</a>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=80')"><span class="badge">Colorful</span></div>
+            <div class="card-body">
+              <h3>Mehndi Decor</h3>
+              <p>Bright desi themes with umbrellas, marigold flowers, colorful seating, dholki corners, and photo walls.</p>
+              <div class="features"><span class="pill">Mehndi</span><span class="pill">Dholki</span><span class="pill">Photo Booth</span></div>
+              <div class="price">From Rs. 120,000</div>
+              <a href="#booking" class="btn btn-primary">Select Theme</a>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1469371670807-013ccf25f16a?auto=format&fit=crop&w=900&q=80')"><span class="badge">Minimal</span></div>
+            <div class="card-body">
+              <h3>Walima Elegance</h3>
+              <p>Soft colors, white florals, glass tables, candle decor, elegant backdrop, and clean luxury styling.</p>
+              <div class="features"><span class="pill">Walima</span><span class="pill">Soft Theme</span><span class="pill">Premium Look</span></div>
+              <div class="price">From Rs. 160,000</div>
+              <a href="#booking" class="btn btn-primary">Design Event</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="packages">
+      <div class="container">
+        <div class="builder">
+          <div class="builder-grid">
+            <div>
+              <p class="eyebrow">Smart Package Builder</p>
+              <h2 class="builder-title">Create your own event package</h2>
+              <p class="builder-text">Select the services you need and instantly estimate your starting budget.</p>
+
+              <div class="option-list">
+                <label class="check-card"><input type="checkbox" class="package" data-name="Wedding Buffet" data-price="185000"> Wedding Buffet</label>
+                <label class="check-card"><input type="checkbox" class="package" data-name="Live BBQ Station" data-price="95000"> Live BBQ Station</label>
+                <label class="check-card"><input type="checkbox" class="package" data-name="Luxury Stage Decor" data-price="180000"> Luxury Stage Decor</label>
+                <label class="check-card"><input type="checkbox" class="package" data-name="Entrance Decor" data-price="70000"> Entrance Decor</label>
+                <label class="check-card"><input type="checkbox" class="package" data-name="Table Styling" data-price="45000"> Table Styling</label>
+                <label class="check-card"><input type="checkbox" class="package" data-name="Photography Corner" data-price="55000"> Photography Corner</label>
+              </div>
+            </div>
+
+            <div class="summary">
+              <h3>Your Estimate</h3>
+              <div id="summaryItems"><p class="form-note">Select services to build package.</p></div>
+              <div class="total" id="totalPrice">Rs. 0</div>
+              <a href="#booking" class="btn btn-primary" style="width:100%;margin-top:18px;">Send Quote Request</a>
+              <p class="form-note">Final price depends on guest count, city, venue size, and selected materials.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="gallery">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Gallery</p>
+          <h2>Our event inspiration</h2>
+          <p>Filter between catering and decor ideas for your upcoming event.</p>
+        </div>
+
+        <div class="filters">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="catering">Catering</button>
+          <button class="filter-btn" data-filter="decor">Decor</button>
+        </div>
+
+        <div class="gallery">
+          <div class="gallery-item" data-type="decor" data-title="Luxury Stage" style="background-image:url('https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=700&q=80')"></div>
+          <div class="gallery-item" data-type="catering" data-title="Dinner Buffet" style="background-image:url('https://images.unsplash.com/photo-1555244162-803834f70033?auto=format&fit=crop&w=700&q=80')"></div>
+          <div class="gallery-item" data-type="decor" data-title="Floral Setup" style="background-image:url('https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=700&q=80')"></div>
+          <div class="gallery-item" data-type="catering" data-title="Live Station" style="background-image:url('https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=700&q=80')"></div>
+          <div class="gallery-item" data-type="decor" data-title="Walima Theme" style="background-image:url('https://images.unsplash.com/photo-1469371670807-013ccf25f16a?auto=format&fit=crop&w=700&q=80')"></div>
+          <div class="gallery-item" data-type="catering" data-title="Premium Serving" style="background-image:url('https://images.unsplash.com/photo-1551218808-94e220e084d2?auto=format&fit=crop&w=700&q=80')"></div>
+          <div class="gallery-item" data-type="decor" data-title="Entrance Decor" style="background-image:url('https://images.unsplash.com/photo-1529634806980-85c3dd6d34ac?auto=format&fit=crop&w=700&q=80')"></div>
+          <div class="gallery-item" data-type="catering" data-title="Dessert Counter" style="background-image:url('https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=700&q=80')"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">How It Works</p>
+          <h2>Simple booking, premium execution</h2>
+        </div>
+
+        <div class="grid grid-3">
+          <div class="card process-card"><div class="icon">1</div><h3>Share Event Details</h3><p>Tell us your event date, guest count, venue, and required service.</p></div>
+          <div class="card process-card"><div class="icon">2</div><h3>Get Custom Proposal</h3><p>We prepare catering menus, decor themes, and complete package pricing.</p></div>
+          <div class="card process-card"><div class="icon">3</div><h3>Enjoy Your Event</h3><p>Our team handles setup, serving, coordination, and final finishing.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="booking">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Booking</p>
+          <h2>Request your free event quote</h2>
+          <p>Fill the form and our team will contact you with a tailored catering and decor proposal.</p>
+        </div>
+
+        <div class="booking-wrap">
+          <div class="booking-info">
+            <h2>Plan once. Celebrate beautifully.</h2>
+            <p>We manage the food, styling, setup, coordination, and finishing so your family can enjoy the event stress-free.</p>
+          </div>
+
+          <form onsubmit="submitBooking(event)">
+            <div class="form-grid">
+              <div class="input-box"><label>Name</label><input required type="text" id="name" placeholder="Your name"></div>
+              <div class="input-box"><label>Phone</label><input required type="tel" id="phone" placeholder="03XXXXXXXXX"></div>
+              <div class="input-box"><label>Service</label><select id="bookingService"><option>Catering</option><option>Decor</option><option>Catering + Decor</option></select></div>
+              <div class="input-box"><label>Event Date</label><input type="date" id="date"></div>
+              <div class="input-box"><label>Guest Count</label><input type="number" id="guests" placeholder="Example: 300"></div>
+              <div class="input-box"><label>City</label><input type="text" id="city" placeholder="Karachi / Lahore / Islamabad"></div>
+              <div class="input-box full"><label>Message</label><textarea id="message" placeholder="Tell us your event type, venue, menu preference, decor theme, and budget."></textarea></div>
+            </div>
+
+            <button class="btn btn-primary" style="width:100%;margin-top:18px;">Submit Booking Request</button>
+            <p class="form-note">This demo form opens WhatsApp with your booking details. Connect it to backend/email later.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">FAQ</p>
+          <h2>Common questions</h2>
+        </div>
+
+        <div class="faq">
+          <div class="faq-item"><div class="faq-q">Do you provide both catering and decor together? <span>+</span></div><div class="faq-a">Yes, you can book catering only, decor only, or a combined package for better coordination and pricing.</div></div>
+          <div class="faq-item"><div class="faq-q">Can menus be customized? <span>+</span></div><div class="faq-a">Yes. You can choose dishes, serving style, live stations, desserts, drinks, and guest count according to your budget.</div></div>
+          <div class="faq-item"><div class="faq-q">Do you visit the venue before decor setup? <span>+</span></div><div class="faq-a">For major events, we recommend a venue visit or video walkthrough to finalize stage size, entry, lighting, and table layout.</div></div>
+          <div class="faq-item"><div class="faq-q">How early should I book? <span>+</span></div><div class="faq-a">For weddings, booking 3 to 6 weeks early is recommended. For peak wedding season, book as early as possible.</div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div><h3>Royal Events</h3><p>Premium catering and decor services for weddings, mehndi, baraat, walima, corporate events, and private celebrations.</p></div>
+        <div><h4>Services</h4><a href="#catering">Wedding Catering</a><a href="#decor">Stage Decor</a><a href="#decor">Mehndi Decor</a><a href="#catering">Corporate Catering</a></div>
+        <div><h4>Company</h4><a href="#home">Home</a><a href="#packages">Packages</a><a href="#gallery">Gallery</a><a href="#booking">Booking</a></div>
+        <div><h4>Contact</h4><p>Phone: 03XX-XXXXXXX</p><p>Email: info@royalevents.pk</p><p>Available in major cities</p></div>
+      </div>
+      <div class="footer-bottom">© 2026 Royal Events. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <a class="whatsapp" href="https://wa.me/923000000000" target="_blank" aria-label="Chat on WhatsApp">☏</a>
+
+  <script>
+    const menuBtn = document.getElementById("menuBtn");
+    const navLinks = document.getElementById("navLinks");
+
+    menuBtn.addEventListener("click", () => {
+      navLinks.classList.toggle("active");
+      menuBtn.textContent = navLinks.classList.contains("active") ? "×" : "☰";
+    });
+
+    document.querySelectorAll(".nav-links a").forEach(link => {
+      link.addEventListener("click", () => {
+        navLinks.classList.remove("active");
+        menuBtn.textContent = "☰";
+      });
+    });
+
+    function quickSearch() {
+      const service = document.getElementById("serviceSelect").value;
+      const event = document.getElementById("eventSelect").value;
+
+      if (service === "Catering") location.href = "#catering";
+      else if (service === "Decor") location.href = "#decor";
+      else location.href = "#packages";
+
+      setTimeout(() => alert(`Showing options for ${service} - ${event}`), 350);
+    }
+
+    const packageChecks = document.querySelectorAll(".package");
+    const summaryItems = document.getElementById("summaryItems");
+    const totalPrice = document.getElementById("totalPrice");
+
+    function updatePackage() {
+      let total = 0;
+      let html = "";
+
+      packageChecks.forEach(item => {
+        if (item.checked) {
+          const name = item.dataset.name;
+          const price = Number(item.dataset.price);
+          total += price;
+          html += `<div class="summary-row"><span>${name}</span><strong>Rs. ${price.toLocaleString()}</strong></div>`;
+        }
+      });
+
+      summaryItems.innerHTML = html || `<p class="form-note">Select services to build package.</p>`;
+      totalPrice.textContent = "Rs. " + total.toLocaleString();
+    }
+
+    packageChecks.forEach(item => item.addEventListener("change", updatePackage));
+
+    const filterBtns = document.querySelectorAll(".filter-btn");
+    const galleryItems = document.querySelectorAll(".gallery-item");
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener("click", () => {
+        filterBtns.forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        const filter = btn.dataset.filter;
+        galleryItems.forEach(item => {
+          const type = item.dataset.type;
+          item.style.display = filter === "all" || filter === type ? "block" : "none";
+        });
+      });
+    });
+
+    document.querySelectorAll(".faq-q").forEach(question => {
+      question.addEventListener("click", () => question.parentElement.classList.toggle("active"));
+    });
+
+    function submitBooking(e) {
+      e.preventDefault();
+
+      const text = `Hello Royal Events,%0A%0AI want a quote.%0A%0AName: ${document.getElementById("name").value}%0APhone: ${document.getElementById("phone").value}%0AService: ${document.getElementById("bookingService").value}%0AEvent Date: ${document.getElementById("date").value}%0AGuests: ${document.getElementById("guests").value}%0ACity: ${document.getElementById("city").value}%0AMessage: ${document.getElementById("message").value}`;
+
+      const whatsappNumber = "923000000000";
+      window.open(`https://wa.me/${whatsappNumber}?text=${text}`, "_blank");
+    }
+  </script>
+</body>
+</html>
